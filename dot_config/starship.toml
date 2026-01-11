@@ -1,0 +1,58 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
+
+[hostname]
+ssh_only = false
+format = "on [󰒋 $hostname](bold magenta) "
+disabled = false
+
+[username]
+show_always = true
+format = "[$user]($style) "
+disabled = false
+
+[directory]
+truncation_length = 3
+truncation_symbol = "…/"
+style = "bold cyan"
+
+[git_branch]
+symbol = " "
+style = "bold yellow"
+
+[git_status]
+style = "bold red"
+
+[python]
+symbol = " "
+format = 'via [${symbol}${pyenv_prefix}(${version} )(\($virtualenv\) )]($style)'
+style = "bold blue"
+pyenv_prefix = "venv "
+
+[package]
+symbol = "󰏗 "
+
+[nodejs]
+symbol = " "
+style = "bold green"
+
+[cmd_duration]
+min_time = 500
+format = "took [󱎫 $duration](bold yellow) "
+
+[custom.cuda]
+command = "nvcc --version | grep release | awk '{print $5}' | cut -d, -f1"
+when = "command -v nvcc"
+shell = ["bash", "--noprofile", "--norc"]
+format = "with [󰢮 CUDA $output](bold green) "
+
+[memory_usage]
+symbol = "󰍛 "
+threshold = 75
+style = "bold dimmed white"
+disabled = false
