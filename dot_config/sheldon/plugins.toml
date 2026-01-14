@@ -25,4 +25,5 @@ github = "zsh-users/zsh-syntax-highlighting"
 [plugins.zsh-autosuggestions]
 github = "zsh-users/zsh-autosuggestions"
 
-
+[plugins.zsh-you-should-use]
+github = "MichaelAquilina/zsh-you-should-use"
